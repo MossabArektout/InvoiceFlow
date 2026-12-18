@@ -274,7 +274,7 @@ function LandingPage() {
               <div className="rounded-[2rem] border border-slate-200 bg-white p-4 shadow-[0_15px_35px_rgba(15,23,42,0.09)]">
                 <div className="mb-3 flex items-center justify-between">
                   <span className="rounded-full bg-slate-900 px-2 py-1 text-[10px] font-bold uppercase tracking-wide text-white">Draft</span>
-                  <span className="text-xs font-semibold text-slate-400">INV-042</span>
+                  <span className="text-xs font-semibold text-slate-500">INV-042</span>
                 </div>
                 <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
                   <div className="h-2 w-24 rounded bg-slate-300" />
@@ -287,7 +287,7 @@ function LandingPage() {
               <div className="rounded-[2rem] border border-indigo-200 bg-white p-4 shadow-[0_20px_45px_rgba(79,70,229,0.18)]">
                 <div className="mb-3 flex items-center justify-between">
                   <span className="rounded-full bg-emerald-100 px-2 py-1 text-[10px] font-bold uppercase tracking-wide text-emerald-700">Ready</span>
-                  <span className="text-xs font-semibold text-slate-400">PDF Export</span>
+                  <span className="text-xs font-semibold text-slate-500">PDF Export</span>
                 </div>
                 <div className="rounded-2xl border border-indigo-100 bg-indigo-50 p-4">
                   <div className="h-2 w-24 rounded bg-indigo-300" />
